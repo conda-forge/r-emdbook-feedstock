@@ -3,7 +3,7 @@
 
 package:
   name: r-emdbook
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: afca37687ff6ce9d93812ced12b3cd7627635a8654e2ee52ab7082e82cb0a0a2
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
